@@ -9,7 +9,7 @@
 * **Бази даних:** MySQL, PostgreSQL, H2
 * **Тестування:** JUnit 5, Mockito, Spring Boot Test
 * **Інструменти:** Maven, Git, Docker, Postman, IntelliJ IDEA
-* **Web / Templates:** Thymeleaf, HTML5, CSS3, REST API
+* **Web / Templates:** Thymeleaf, HTML5, CSS3, REST API, Angular
 
 ### 📌 Основні проєкти
 
