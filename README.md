@@ -1,16 +1,22 @@
-## Hi there 👋
+### Viktoriia 
 
-<!--
-**ViktoriaVvd/ViktoriaVvd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Java Backend Developer** з використанням екосистеми **Spring**. Орієнтуюся на чисту архітектуру та надійну систему.
+---
 
-Here are some ideas to get you started:
+### 🛠 Технології та інструменти
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* **Backend:** Java 17+, Spring Boot, Spring MVC, Spring Security, Spring Data JPA, Hibernate
+* **Бази даних:** MySQL, PostgreSQL, H2
+* **Тестування:** JUnit 5, Mockito, Spring Boot Test
+* **Інструменти:** Maven, Git, Docker, Postman, IntelliJ IDEA
+* **Web / Templates:** Thymeleaf, HTML5, CSS3, REST API
+
+### 📌 Основні проєкти
+
+* **[E-щоденник](https://github.com/ViktoriaVvd/DiarySystem.git)** — система електронного щоденника для організації освітнього процесу. Адаптований як для загальноосвітніх закладів, так і для індивідуальної репетиторської діяльності.
+  *Стек: ...*
+
+* **[Book Store](https://github.com/ViktoriaVvd/BookStore.git)** — вебзастосунок онлайн-книгарні на Spring Boot (MVC). Реалізовано кошик, оформлення замовлень із перевіркою балансу, розмежування прав для 4 ролей (Spring Security), локалізацію (EN/UK) та серверну валідацію.
+  *Стек: Java 17, Spring Boot, Spring Security, Spring Data JPA, Thymeleaf, H2.*
+
+---
